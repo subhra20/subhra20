@@ -1,109 +1,83 @@
-<h1 align="center">👨‍💻 Subhrajit Majumder</h1>
+<h1 align="center">Subhrajit Majumder</h1>
 
 <p align="center">
-  <b>🔧 Post Graduate Embedded Systems Developer | Embedded Firmware & Device Driver Development | RTOS Enthusiast</b><br>
-  <i>Passionate about innovation in hardware-software integration and real-time systems.</i>
+  <b>Post Graduate Senior Embedded Software Architect</b><br>
+  Bootloaders · secure OTA · industrial gateways · RTOS · edge AI on STM32 and Renesas<br>
+  <i>M.Tech Embedded Systems, CDAC Mohali · Granted patent in multi-axis OCT imaging · Kolkata, India</i>
 </p>
 
 <p align="center">
-  <a href="mailto:subhrajitkpc@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/subhrajit-majumder-260218127"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://github.com/subhra20"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.hackster.io/subhrajitkpc"><img src="https://img.shields.io/badge/Hackster.io-2C3454?style=for-the-badge&logo=hackster&logoColor=white"></a>
+  <a href="https://subhra20.github.io"><img src="https://img.shields.io/badge/Portfolio-subhra20.github.io-0a7c86?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/subhrajit-majumder-260218127"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:subhrajitkpc@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.upwork.com/freelancers/~0128662c9844906911"><img src="https://img.shields.io/badge/Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
+  <a href="https://www.hackster.io/subhrajitkpc"><img src="https://img.shields.io/badge/Hackster.io-2C3454?style=for-the-badge&logo=hackster&logoColor=white" alt="Hackster"></a>
 </p>
+
+---
+
+## About
+
+Four years of production firmware for defence radios, eye scanners, battery packs and factory floors, all built to keep working long after I've left the room.
+
+I design **fail-safe bootloaders, secure over-the-air updates, industrial gateways and RTOS systems**, and I write down the spec, the audit and the root cause, not only the patch.
+
+- 🏭 **Now:** industrial dataloggers and gateway development, industrial smart sensors at M. B. Control & Systems, Kolkata
+- 🚀 **Shipped (Mar 2026):** an end-to-end FOTA platform with a dual-bank bootloader, rollback and AES-256 encrypted payloads
+- 📜 **Patent granted (Feb 2026):** *An ArMAC based system and method thereof*, No. 202441061476
+- 🧪 **On my bench:** STM32N6 edge vision and audio DSP pipelines on the Neural-ART NPU
+- 🤝 **Open to:** senior and lead embedded roles (Kolkata, hybrid or remote), research collaborations, and freelance work via [Upwork](https://www.upwork.com/freelancers/~0128662c9844906911)
+
+---
+
+## Selected work
+
+| Project | What it does | Stack |
+|---|---|---|
+| **Modbus RTU ⇄ TCP converter with gateway support** | Bidirectional RTU-to-TCP and TCP-to-RTU bridge for RS-232, RS-485 and SDI-12 field devices, with unit-ID routing and a table-driven embedded web UI | Renesas FSP · ThreadX · NetX Duo |
+| **BLE sensor and power gateway** | Battery-powered gateway polling RS-485 Modbus sensors and streaming live data to a mobile app over a custom BLE JSON protocol | STM32WBA · ThreadX · BLE · USB-PD |
+| **FOTA bootloader and secure OTA** | Dual-bank A/B flash with CRC checks and automatic rollback, REST command channel, AES-256 payloads | Renesas RA/RX · ThreadX · AES-256 |
+| **[TetraGate](https://github.com/subhra20/TetraGate)** | Four-channel LoRa gateway, one radio per SPI bus and FreeRTOS task, AES-128-CMAC authenticated nodes, touch UI and browser console | STM32F429 · FreeRTOS · LoRa |
+| **[STM32 LoRa library for RFM9xW](https://github.com/subhra20/STM32-LoRa-Firmware-for-RFM9XW-Multi-Channel-Gateway-Support)** | Lightweight HAL driver exposing every LoRa parameter, tested on F407, F429ZI and G030 | STM32 HAL · C |
+| **5G OCT imaging and eye tracking** | Hardware and firmware lead for an ophthalmic OCT device: 4-axis motor control, IR eye tracking, 5G offload (the work behind the patent) | Motion control · IR · 5G |
+| **16-cell 48 V battery management** | Cell balancing, SoC estimation, multi-level fault protection and an LVGL Wi-Fi dashboard | BMS · LVGL |
+| **6-channel defence LoRa cluster** | RTOS-based parallel LoRa gateway for border surveillance with adaptive channel allocation | RTOS · LoRa |
+| **AIoT plant disease detection** | Edge-AI crop disease detection driving precision spray actuators | Jetson · computer vision |
+
+More detail, diagrams and bench data: **[subhra20.github.io](https://subhra20.github.io)**
+
+---
+
+## Toolbench
+
+| | |
+|---|---|
+| **Languages** | Embedded C, C++ |
+| **MCUs** | STM32 (N6, WBA, F4, G0), Renesas RA/RX, ESP32 |
+| **RTOS** | Azure RTOS / ThreadX, NetX Duo, FileX, USBX, FreeRTOS |
+| **Protocols** | Modbus RTU/TCP, RS-232/485, SDI-12, BLE, LoRa, CAN, SPI, I²C |
+| **Security** | AES-256, AES-CMAC, CRC-32, secure boot, OTA authentication |
+| **Memory** | Data flash, NOR/QSPI, EEPROM, wear-levelling, dual-bank layouts |
+| **Edge AI & DSP** | Neural-ART NPU, CMSIS-DSP, Helium, NVIDIA Jetson |
+| **Toolchains** | Renesas e2 studio, STM32CubeIDE, Keil MDK, LVGL, Git |
+
+---
+
+## Research
+
+- 📜 **Patent** · *An ArMAC based system and method thereof*, No. 202441061476, granted 20 Feb 2026
+- 📄 *Smart Watertap Control System*, IJAEM, Vol. 3, Issue 7, 2021
+- 📄 *Wise Chatbot Based on AI*, IJSRED, Vol. 4, Issue 4, 2021
+- ✍️ [Unlocking the power of W25Q flash memory: a firmware deep dive](https://www.linkedin.com/pulse/unlocking-power-w25q-flash-memory-deep-dive-firmware-majumder-knhhc/)
+
+## Education
+
+- **M.Tech, Embedded Systems**, CDAC Mohali (MeitY, Govt. of India), 2020–2022
+- **B.Tech, Electronics & Communication**, St. Thomas College of Engineering & Technology, Kolkata, 2017–2020
+- **Diploma, Electronics & Telecommunication**, Kingston Polytechnic College, Kolkata, 2014–2017
+
+---
 
 <p align="center">
-  <img src="https://pbs.twimg.com/profile_images/1337364620105805825/Y_5SbcCA_400x400.jpg" alt="CDAC Logo" width="120"/>
+  📫 <a href="mailto:subhrajitkpc@gmail.com">subhrajitkpc@gmail.com</a> · <a href="https://www.linkedin.com/in/subhrajit-majumder-260218127">LinkedIn</a> · <a href="https://subhra20.github.io">Portfolio</a>
 </p>
-
----
-
-## 🚀 About Me
-
-🔬 I’m a dedicated **Post Graduate Embedded Systems Engineer** with expertise in **IoT**, **LoRaWAN**, **Battery Management Systems**, **Edge AI**, and **RTOS-based development**.
-
-🧠 With an M.Tech in Embedded Systems from **CDAC Mohali (operating under the Ministry of Electronics and Information Technology, Government of India)**, I have contributed to a variety of high-impact projects including medical imaging devices, smart agriculture systems, and military-grade embedded platforms.
-
-🛠 I enjoy working on full-stack embedded solutions — from PCB design to firmware development to cloud interfacing — with a special love for **hands-on prototyping**.
-
----
-
-## 🛠️ Skills & Tools
-
-### 👨‍🔧 Languages & Firmware
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Embedded C](https://img.shields.io/badge/Embedded--C-blue?style=for-the-badge)
-
-### 🧩 Platforms & Boards
-![STM32](https://img.shields.io/badge/STM32-blue?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-grey?style=for-the-badge)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white)
-![Jetson Nano](https://img.shields.io/badge/Jetson--Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![BeagleBone Black](https://img.shields.io/badge/BeagleBone%20Black-EA7600?style=for-the-badge&logo=beaglebone&logoColor=white)
-
-### 🔌 Protocols & Communication
-![UART](https://img.shields.io/badge/UART-Serial-orange?style=for-the-badge)
-![SPI](https://img.shields.io/badge/SPI-Synchronous-blue?style=for-the-badge)
-![I2C](https://img.shields.io/badge/I2C-Master--Slave-lightgrey?style=for-the-badge)
-![LoRaWAN](https://img.shields.io/badge/LoRaWAN-Semtech-00A591?style=for-the-badge)
-
-### ⚙️ Tools & IDEs
-![STM32CubeIDE](https://img.shields.io/badge/STM32CubeIDE-blue?style=for-the-badge)
-![Keil](https://img.shields.io/badge/Keil-uVision-00AEEF?style=for-the-badge)
-![Arduino IDE](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![LVGL](https://img.shields.io/badge/LVGL-GUI-purple?style=for-the-badge)
-![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-green?style=for-the-badge)
-![TouchGFX Designer](https://img.shields.io/badge/TouchGFX-Designer-red?style=for-the-badge)
-![STMStudio](https://img.shields.io/badge/STMStudio-Debug-orange?style=for-the-badge)
-![STM32CubeProgrammer](https://img.shields.io/badge/STM32CubeProgrammer-Flasher-blue?style=for-the-badge)
-![SquareLine Studio](https://img.shields.io/badge/SquareLine-Studio-yellow?style=for-the-badge)
-
----
-
-## 🧪 Projects
-
-| 💡 Project | 🔍 Description |
-|-----------|----------------|
-| 🛰 **6-Channel LoRa Gateway Cluster** | RTOS-based real-time system with adaptive channel allocation, inter-gateway sync, and cloud uplink support. |
-| ⚡ **Smart Battery Monitoring System (48V, 50A)** | Designed a WiFi-enabled BMS interface using TI BQ tools for 16-cell packs. |
-| 👁️ **5G OCT Imaging with Eye Tracking** | Developed 4-axis joystick-based controller and infrared pupil tracking for medical imaging navigation. |
-| 🌿 **AIoT Plant Disease Detection** | Edge AI model running on IoT device, automated targeted spray for precision farming. |
-| 💣 **Wireless Claymore Mine with LoRa & GPS** | Military application firmware with encrypted LoRa & precise GPS-based control. |
-| 🔐 **RFID + Password Cloud Attendance** | Dual-authentication system with real-time cloud logging and CSV export. |
-
----
-
-## 📜 Publications
-
-- 🧾 *Smart Watertap Control System*, IJAEM, Vol.3, Issue 7 (2021)  
-- 🧠 *Wise Chatbot based on AI*, IJSRED, Vol.4, Issue 4 (2021)
-
----
-
-## 🧪 Personal Embedded Lab
-
-🛠 I maintain a self-built embedded R&D lab with:
-
-- 🧲 **Logic Analyzers**, **Oscilloscopes (DSO/MSO)**  
-- 🔧 **Reflow Oven**, **BGA Soldering Station**  
-- ⚡ **Bench Power Supplies**, **DC Load Testers**  
-- 🖨 **3D Printers**, **Precision Multimeters**  
-
-This allows me to build, test, and scale embedded systems for real-world environments.
-
----
-
-## 📫 Let’s Collaborate
-
-I’m open to:
-- 🧠 R&D collaborations in Embedded/AIoT
-- 🛰 Freelance or consulting in LoRa, RTOS, and BMS
-- 🤝 Open-source embedded tool development
-
-📩 **Reach me at:** subhrajitkpc@gmail.com  
-🔗 Or connect on [LinkedIn](https://www.linkedin.com/in/subhrajit-majumder-260218127)
-
----
-
-> *“Engineering is the closest thing to magic that exists in the real world.”*
