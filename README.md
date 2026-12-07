@@ -180,11 +180,6 @@ Four-channel LoRa gateway: four RFM95W radios on four frequencies, each on its o
 | 🔐 **RFID + password attendance** | Dual authentication with cloud logging |
 </details>
 
-<p align="center">
-  <a href="https://github.com/subhra20/TetraGate"><img src="https://github-readme-stats.vercel.app/api/pin/?username=subhra20&repo=TetraGate&theme=transparent&title_color=0a7c86&icon_color=4b3fbf&border_color=d0d7de" alt="TetraGate"/></a>
-  <a href="https://github.com/subhra20/STM32-LoRa-Firmware-for-RFM9XW-Multi-Channel-Gateway-Support"><img src="https://github-readme-stats.vercel.app/api/pin/?username=subhra20&repo=STM32-LoRa-Firmware-for-RFM9XW-Multi-Channel-Gateway-Support&theme=transparent&title_color=0a7c86&icon_color=4b3fbf&border_color=d0d7de" alt="STM32 LoRa library"/></a>
-</p>
-
 ---
 
 ## 🧰 Toolbench
@@ -239,12 +234,7 @@ Four-channel LoRa gateway: four RFM95W radios on four frequencies, each on its o
 ## 📊 GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=subhra20&show_icons=true&include_all_commits=true&theme=transparent&title_color=0a7c86&icon_color=4b3fbf&text_color=6e7781&border_color=d0d7de" alt="GitHub stats"/>
   <img height="165" src="https://streak-stats.demolab.com?user=subhra20&theme=transparent&ring=0a7c86&fire=e0605a&currStreakLabel=0a7c86&border=d0d7de" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=subhra20&bg_color=ffffff00&color=6e7781&line=0a7c86&point=e0605a&area=true&area_color=0a7c86&hide_border=true" alt="Contribution graph"/>
 </p>
 
 ---
